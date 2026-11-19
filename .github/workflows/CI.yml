@@ -1,11 +1,6 @@
 name: CI
 
 on:
-  release:
-    types: [published]
-  push:
-    tags:
-      - "v*"
   workflow_dispatch:
 
 # Minimal repo-level permissions; job-level permissions override where needed.
