@@ -1,5 +1,5 @@
 <!-- cowlsly-labs-animated-banner -->
-<p align="center"><img src="https://raw.githubusercontent.com/Cowlsly/cowlsly-labs-public-repository-template/e3b06c3a7e63e0aafdd38af2d8437fc05802a971/assets/branding/animations/cowlsly-labs-twin-dance.gif" width="280" alt="Cowlsly Labs — Marla and Ussylia dancing" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Cowlsly-Labs/cowlsly-labs-public-repository-template/cf6003f67e857e25a65debe9ced98c147dbd7ad2/assets/branding/animations/cowlsly-labs-beach-trio.gif" width="540" alt="Cowlsly Labs: Marla, Ussylia and Sascha on the beach" /></p>
 <!-- /cowlsly-labs-animated-banner -->
 
 <img alt="gpt-oss-120" src="./docs/gpt-oss.svg">
